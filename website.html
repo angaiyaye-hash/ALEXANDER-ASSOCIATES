@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ALEXANDER & ASSOCIATES</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f9;
+      color: #333;
+    }
+    /* Slideshow container */
+    .slideshow-container {
+      position: relative;
+      height: 400px;
+      overflow: hidden;
+    }
+    .slide {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background-size: cover;
+      background-position: center;
+      opacity: 0;
+      transition: opacity 1s ease-in-out;
+    }
+    .slide.active {
+      opacity: 1;
+    }
+    .slide-text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background-color: rgba(0,0,0,0.5);
+      color: white;
+      padding: 20px;
+      border-radius: 8px;
+      text-align: center;
+    }
+    nav {
+      background-color: #DAA520;
+      text-align: center;
+      padding: 15px;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 40px 20px;
+    }
+    .services {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+    }
+    .service-box {
+      background: white;
+      padding: 20px;
+      margin: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      width: 250px;
+      text-align: center;
+      border-top: 4px solid #004080;
+    }
+    .service-box img {
+      width: 100%;
+      border-radius: 5px;
+      margin-bottom: 10px;
+    }
+    form {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      max-width: 500px;
+      margin: auto;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    form button {
+      background-color: #004080;
+      color: white;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    form button:hover {
+      background-color: #003366;
+    }
+    footer {
+      background-color: #004080;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Slideshow Banner -->
+  <div class="slideshow-container">
+    <div class="slide active" style="background-image: url('https://images.pexels.com/photos/20552572/pexels-photo-20552572.jpeg');">
+      <div class="slide-text">
+        <h1>ALEXANDER & ASSOCIATES</h1>
+        <p>Professional Accounting & Auditing Services</p>
+      </div>
+    </div>
+    <div class="slide" style="background-image: url('https://images.pexels.com/photos/210990/pexels-photo-210990.jpeg');">
+      <div class="slide-text">
+        <h1>Trusted Expertise</h1>
+        <p>Financial Statement Reviews & Tax Audits</p>
+      </div>
+    </div>
+    <div class="slide" style="background-image: url('https://images.pexels.com/photos/669610/pexels-photo-669610.jpeg');">
+      <div class="slide-text">
+        <h1>Governance & Compliance</h1>
+        <p>Assurance, Internal Audit & Tax Law Advisory</p>
+      </div>
+    </div>
+  </div>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>At ALEXANDER & ASSOCIATES, we provide trusted accounting and auditing services to help organizations achieve compliance, transparency, and financial excellence.</p>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="service-box">
+        <img src="https://images.pexels.com/photos/210990/pexels-photo-210990.jpeg" alt="Financial documents">
+        <h3>Financial Statement Review</h3>
+        <p>Ensuring accuracy and compliance in your financial reporting.</p>
+      </div>
+      <div class="service-box">
+        <img src="https://images.pexels.com/photos/669610/pexels-photo-669610.jpeg" alt="Tax papers">
+        <h3>Tax Audits</h3>
+        <p>Comprehensive tax audit services to safeguard your business.</p>
+      </div>
+      <div class="service-box">
+        <img src="https://images.pexels.com/photos/20552572/pexels-photo-20552572.jpeg" alt="Assurance documents">
+        <h3>Assurance Services</h3>
+        <p>Independent assurance to build trust with stakeholders.</p>
+      </div>
+      <div class="service-box">
+        <img src="https://images.pexels.com/photos/210990/pexels-photo-210990.jpeg" alt="Internal audit papers">
+        <h3>Internal Audit</h3>
+        <p>Strengthening internal controls and risk management.</p>
+      </div>
+      <div class="service-box">
+        <img src="https://images.pexels.com/photos/669610/pexels-photo-669610.jpeg" alt="Tax law advisory">
+        <h3>Tax Law Advisory</h3>
+        <p>Expert guidance on tax laws and compliance requirements.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form action="mailto:info@alexanderassociates.com" method="post" enctype="text/plain">
+      <label for="name">Your Name:</label>
+      <input type="text" id="name" name="name" required>
+      <label for="email">Your Email:</label>
+      <input type="email" id="email" name="email" required>
+      <label for="message">Your Message:</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 ALEXANDER & ASSOCIATES. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Slideshow Script -->
+  <script>
+    let slides = document.querySelectorAll('.slide');
+    let currentIndex = 0;
+
+    function showNextSlide() {
+      slides[currentIndex].classList.remove('active');
+      currentIndex = (currentIndex + 1) % slides.length;
+      slides[currentIndex].classList.add('active');
+    }
+
+    setInterval(showNextSlide, 4000); // Change slide every 10 seconds
+  </script>
+</body>
+</html>
